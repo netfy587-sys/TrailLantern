@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<!--
+  TRAIL LANTERN - SECTION LIST
+  (Ctrl+F karke number ya naam search karein, jaise "5. GRAND")
+
+   STYLE (colors, fonts, size) : <style> ke andar
+   1. Header aur Menu           7. Yellowstone
+   2. Hero (title aur photo)    8. Trip Planning
+   3. Ad 1                      9. Leave No Trace
+   4. Parks kyun zaroori       10. Disclaimer
+   5. Grand Canyon             11. Ad 3
+   6. Ad 2                     12. Footer
+-->
+<html lang="en-US">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Trail Lantern | A Friendly Guide to America’s National Parks</title>
+    <meta name="description" content="From canyon rims to geyser basins, learn how to choose a park, plan calmly and leave it as beautiful as you found it.">
+    <style>
+
+    /* ========== BASIC SETTING (poore page ke liye) ========== */
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+    html {
+      scroll-behavior: smooth;
+    }
+    body {
+      font: 18px/1.7 "Segoe UI",Arial,sans-serif;
+      color: #1d2830;
+      background: #fff;
+    }
+    h1,h2,h3,.logo {
+      font-family: Georgia,serif;
+      line-height: 1.25;
+    }
+
+    /* ========== HEADER aur MENU ========== */
+    header {
+      position: sticky;
+      top: 0;
+      background: #fff;
+      border-bottom: 4px solid #8a3b12;
+      z-index: 2;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      padding: 12px 5%;
+      gap: 8px;
+    }
+    .logo {
+      font-size: 26px;
+      font-weight: 700;
+      color: #8a3b12;
+      text-decoration: none;
+    }
+    nav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 16px;
+    }
+    nav a {
+      color: #1d2830;
+      text-decoration: none;
+      font-size: 16px;
+      font-weight: 600;
+    }
+
+    /* ========== HERO (sabse upar ka title) aur IMAGES ========== */
+    .hero {
+      text-align: center;
+      padding: 48px 20px 0;
+    }
+    h1 {
+      font-size: clamp(32px,6vw,54px);
+      max-width: 850px;
+      margin: 0 auto 12px;
+    }
+    .hero p {
+      max-width: 680px;
+      margin: 0 auto 24px;
+    }
+    main,.ad {
+      max-width: 820px;
+      margin: auto;
+      padding: 0 20px;
+    }
+    figure {
+      margin: 0 0 20px;
+    }
+    figure img {
+      width: 100%;
+      height: 440px;
+      object-fit: cover;
+      border-radius: 10px;
+    }
+    .wide {
+      max-width: 1100px;
+      margin: auto;
+    }
+    figcaption {
+      font-size: 13px;
+      color: #566;
+    }
+    a {
+      color: #8a3b12;
+    }
+
+    /* ========== SECTIONS, HEADINGS, TEXT ========== */
+    section {
+      padding: 36px 0;
+      border-bottom: 1px solid #dde;
+      scroll-margin-top: 100px;
+    }
+    h2 {
+      font-size: 31px;
+      margin-bottom: 14px;
+    }
+    h3 {
+      color: #8a3b12;
+      margin: 20px 0 4px;
+    }
+    p {
+      margin-bottom: 14px;
+    }
+
+    /* ========== ADS ========== */
+    .ad {
+      margin-top: 20px;
+    }
+
+    /* ========== FOOTER ========== */
+    footer {
+      background: #8a3b12;
+      color: #fff;
+      text-align: center;
+      padding: 28px 20px;
+    }
+    footer a {
+      color: #fff;
+      margin: 0 10px;
+    }
+    </style>
+  </head>
+  <body>
+
+    <!-- ==================== 1. HEADER aur MENU ==================== -->
+    <header>
+      <a class="logo" href="#">Trail Lantern</a>
+      <nav>
+        <a href="#s0">Start</a>
+        <a href="#s1">Canyon</a>
+        <a href="#s2">Yellowstone</a>
+        <a href="#s3">Planning</a>
+        <a href="#s4">Respect</a>
+      </nav>
+    </header>
+
+    <!-- ==================== 2. HERO (main title aur photo) ==================== -->
+    <div class="hero">
+      <h1>A Friendly Guide to America’s National Parks</h1>
+      <p>From canyon rims to geyser basins, learn how to choose a park, plan calmly and leave it as beautiful as you found it.</p>
+      <figure class="wide">
+        <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Tunnel_View%2C_Yosemite_Valley%2C_Yosemite_NP_-_Diliff.jpg?width=1400" alt="Yosemite Valley seen from Tunnel View" onerror="this.parentNode.style.display='none'">
+        <figcaption>Yosemite Valley seen from Tunnel View. <a href="https://commons.wikimedia.org/wiki/File:Tunnel_View%2C_Yosemite_Valley%2C_Yosemite_NP_-_Diliff.jpg" rel="noopener">Photo credit and license</a></figcaption>
+      </figure>
+    </div>
+
+    <!-- ==================== 3. AD 1 ==================== -->
+    <div class="ad">
+      <!-- Google ad code 1 -->
+      <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-XXXXXXXXXXXXXXXX" data-ad-slot="0000000001" data-ad-format="auto" data-full-width-responsive="true"></ins>
+    </div>
+
+    <!-- ==================== MAIN CONTENT START ==================== -->
+    <main>
+
+      <!-- ==================== 4. PARKS KYUN ZAROORI HAIN ==================== -->
+      <section id="s0">
+        <h2>Why the Parks Matter</h2>
+        <p>The United States has 63 national parks, protecting deserts, rainforests, glaciers, caves and coral reefs. Yellowstone became the first in 1872, and the National Park Service was created in 1916.</p>
+        <p>A visit does not have to be an expedition. A scenic drive, a short boardwalk and one ranger talk can make a memorable day for children, grandparents and first-time travelers alike.</p>
+      </section>
+
+      <!-- ==================== 5. GRAND CANYON ==================== -->
+      <section id="s1">
+        <h2>Grand Canyon, Arizona</h2>
+        <figure class="">
+          <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Grand_Canyon_South_Rim_Sunset.jpeg?width=1400" alt="Sunset from the South Rim of the Grand Canyon" onerror="this.parentNode.style.display='none'">
+          <figcaption>Sunset from the South Rim of the Grand Canyon. <a href="https://commons.wikimedia.org/wiki/File:Grand_Canyon_South_Rim_Sunset.jpeg" rel="noopener">Photo credit and license</a></figcaption>
+        </figure>
+        <p>The canyon is about 277 miles long and up to a mile deep. Its layered walls show a very long record of Earth’s history.</p>
+        <h3>Tips for the rim</h3>
+        <p>The South Rim is the busier, more developed side and is usually open all year. Sunrise and sunset bring softer light and richer color.</p>
+        <h3>Hiking below</h3>
+        <p>The walk down is easy to start and hard to finish. Temperatures rise as you descend, so turn around early, carry water and salty snacks, and avoid midday summer heat.</p>
+      </section>
+
+      <!-- ==================== 6. AD 2 ==================== -->
+      <div class="ad">
+        <!-- Google ad code 2 -->
+        <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-XXXXXXXXXXXXXXXX" data-ad-slot="0000000002" data-ad-format="auto" data-full-width-responsive="true"></ins>
+      </div>
+
+      <!-- ==================== 7. YELLOWSTONE ==================== -->
+      <section id="s2">
+        <h2>Yellowstone’s Living Ground</h2>
+        <figure class="">
+          <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Grand_Prismatic_Spring_2013.jpg?width=1400" alt="Grand Prismatic Spring in Yellowstone" onerror="this.parentNode.style.display='none'">
+          <figcaption>Grand Prismatic Spring in Yellowstone. <a href="https://commons.wikimedia.org/wiki/File:Grand_Prismatic_Spring_2013.jpg" rel="noopener">Photo credit and license</a></figcaption>
+        </figure>
+        <p>Yellowstone spreads across Wyoming, Montana and Idaho. Geysers, mud pots and hot springs make it unlike anywhere else, with Old Faithful the best known.</p>
+        <h3>Stay on boardwalks</h3>
+        <p>Thermal ground can be thin and the water scalding.</p>
+        <h3>Give wildlife room</h3>
+        <p>Stay at least 100 yards from bears and wolves and 25 yards from bison, elk and other animals. Use a zoom lens instead of walking closer.</p>
+      </section>
+
+      <!-- ==================== 8. TRIP PLANNING ==================== -->
+      <section id="s3">
+        <h2>Plan a Trip Without Stress</h2>
+        <h3>Pick the season first</h3>
+        <p>Summer opens high mountain roads but brings crowds. Spring and fall are often quieter. Winter is magical but may close roads.</p>
+        <h3>Check before you go</h3>
+        <p>Look at the park’s official page for reservations, permits, closures and weather. Book lodging and campsites early.</p>
+        <h3>Pack smart</h3>
+        <p>Bring layers, sturdy shoes, sun protection, water, a paper map and a small first aid kit. Phone signal can disappear.</p>
+        <h3>Think beyond the famous names</h3>
+        <p>Great Smoky Mountains is the most visited, while parks such as Great Basin or North Cascades offer more quiet.</p>
+      </section>
+
+      <!-- ==================== 9. LEAVE NO TRACE ==================== -->
+      <section id="s4">
+        <h2>Leave No Trace</h2>
+        <p>Carry out all trash, stay on marked trails, never feed animals and leave rocks, plants and artifacts where they are. Keep noise low so others can enjoy the silence too.</p>
+      </section>
+
+      <!-- ==================== 10. DISCLAIMER ==================== -->
+      <section>
+        <p><strong>Disclaimer:</strong> Trail Lantern offers general educational information. Conditions and rules change, so check with official local sources before you act. This site is independent and not affiliated with any government agency or organization mentioned.</p>
+      </section>
+    </main>
+
+    <!-- ==================== 11. AD 3 ==================== -->
+    <div class="ad">
+      <!-- Google ad code 3 -->
+      <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-XXXXXXXXXXXXXXXX" data-ad-slot="0000000003" data-ad-format="auto" data-full-width-responsive="true"></ins>
+    </div>
+
+    <!-- ==================== 12. FOOTER ==================== -->
+    <footer>
+      <p><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms &amp; Conditions</a></p>
+      <p>© 2026 Trail Lantern</p>
+    </footer>
+  </body>
+</html>
